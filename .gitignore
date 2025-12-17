@@ -1,0 +1,16 @@
+# Environments
+.env
+venv/
+bin/
+
+# Data & Models (Crucial for Health DS)
+data/
+models/*.pkl
+models/*.h5
+models/*.joblib
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
